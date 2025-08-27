@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(242, 120, 141);
+}
+h1{
+    color: rgb(59, 19, 112);
+    font-weight: bolder;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-transform: uppercase;
+}
+h2{
+    color: rgb(237, 237, 237);
+}
